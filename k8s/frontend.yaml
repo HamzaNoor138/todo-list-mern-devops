@@ -38,8 +38,8 @@ metadata:
     app: frontend
   annotations:
     service.beta.kubernetes.io/azure-load-balancer-health-probe-request-path: /
-    # Azure DNS label - will create: todo-app.<region>.cloudapp.azure.com
-    service.beta.kubernetes.io/azure-dns-label-name: todo-app
+    # Azure DNS label - will create: todo-app-mern.<region>.cloudapp.azure.com
+    service.beta.kubernetes.io/azure-dns-label-name: todo-app-mern
 spec:
   type: LoadBalancer
   ports:
